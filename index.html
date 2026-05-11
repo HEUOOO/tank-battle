@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>坦克大战 - Tank Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🎮 坦克大战</h1>
+        <div class="hud">
+            <div class="hud-item">分数: <span id="score">0</span></div>
+            <div class="hud-item">生命: <span id="lives">3</span></div>
+            <div class="hud-item">关卡: <span id="level">1</span></div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="controls">
+            <p><strong>操作说明:</strong></p>
+            <p>🎯 移动: <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> 或 方向键</p>
+            <p>💥 射击: <kbd>空格键</kbd> 或 <kbd>J</kbd></p>
+            <p>⏸️ 暂停: <kbd>P</kbd> | 🔄 重启: <kbd>R</kbd></p>
+        </div>
+        <div id="startScreen" class="overlay">
+            <div class="overlay-content">
+                <h2>🚀 准备战斗!</h2>
+                <p>消灭所有敌方坦克,保护你的基地!</p>
+                <button id="startBtn">开始游戏</button>
+            </div>
+        </div>
+        <div id="gameOverScreen" class="overlay hidden">
+            <div class="overlay-content">
+                <h2 id="gameOverTitle">💀 游戏结束</h2>
+                <p>最终分数: <span id="finalScore">0</span></p>
+                <button id="restartBtn">再来一局</button>
+            </div>
+        </div>
+        <div id="pauseScreen" class="overlay hidden">
+            <div class="overlay-content">
+                <h2>⏸️ 暂停中</h2>
+                <p>按 P 继续</p>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
